@@ -1,0 +1,18 @@
+{
+  "name": "7376231ec191",
+  "version": "1.0.0",
+  "description": "",
+  "main": "USAGE_EXAMPLES.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^9.0.1",
+    "axios": "^1.5.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
